@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Restaurant Menu</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Segoe UI, sans-serif;
+}
+
+body{
+    background:#020617;
+    color:#e5e7eb;
+}
+
+/* HEADER */
+.header{
+    padding:20px 40px;
+    background:#0f172a;
+    font-size:22px;
+    font-weight:600;
+}
+
+/* MENU GRID */
+.menu-container{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:24px;
+    padding:40px;
+}
+
+/* MENU CARD */
+.menu-card{
+    background:#020617;
+    border-radius:16px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.4);
+    overflow:hidden;
+    transition:transform 0.3s;
+}
+
+.menu-card:hover{
+    transform:translateY(-6px);
+}
+
+/* IMAGE */
+.menu-card img{
+    width:100%;
+    height:180px;
+    object-fit:cover;
+}
+
+/* CONTENT */
+.menu-content{
+    padding:16px;
+}
+
+.menu-title{
+    font-size:18px;
+    font-weight:600;
+}
+
+.menu-desc{
+    font-size:13px;
+    color:#9ca3af;
+    margin:6px 0 10px;
+    line-height:1.4;
+}
+
+/* META */
+.menu-meta{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:12px;
+}
+
+.price{
+    font-size:16px;
+    font-weight:600;
+    color:#22c55e;
+}
+
+.rating{
+    background:#16a34a;
+    padding:4px 8px;
+    border-radius:12px;
+    font-size:12px;
+}
+
+/* BUTTON */
+button{
+    width:100%;
+    padding:10px;
+    border:none;
+    border-radius:10px;
+    background:#60a5fa;
+    color:#020617;
+    font-size:14px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#3b82f6;
+}
+
+/* RESPONSIVE */
+@media(max-width:1024px){
+    .menu-container{
+        grid-template-columns:repeat(2,1fr);
+    }
+}
+
+@media(max-width:600px){
+    .menu-container{
+        grid-template-columns:1fr;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="header">🍽️ Restaurant Menu</div>
+
+<div class="menu-container">
+
+<!-- ITEM 1 -->
+<div class="menu-card">
+    <img src="https://images.unsplash.com/photo-1604908177522-4029c3a1db5d">
+    <div class="menu-content">
+        <div class="menu-title">Chicken Biryani</div>
+        <div class="menu-desc">Aromatic basmati rice cooked with tender chicken and spices.</div>
+        <div class="menu-meta">
+            <span class="price">₹220</span>
+            <span class="rating">★ 4.6</span>
+        </div>
+        <button>Add to Cart</button>
+    </div>
+</div>
+
+<!-- ITEM 2 -->
+<div class="menu-card">
+    <img src="https://images.unsplash.com/photo-1628294896516-344152572ee3">
+    <div class="menu-content">
+        <div class="menu-title">Paneer Butter Masala</div>
+        <div class="menu-desc">Soft paneer cubes in rich buttery tomato gravy.</div>
+        <div class="menu-meta">
+            <span class="price">₹190</span>
+            <span class="rating">★ 4.4</span>
+        </div>
+        <button>Add to Cart</button>
+    </div>
+</div>
+
+<!-- ITEM 3 -->
+<div class="menu-card">
+    <img src="https://images.unsplash.com/photo-1601050690597-df0568f70950">
+    <div class="menu-content">
+        <div class="menu-title">Veg Fried Rice</div>
+        <div class="menu-desc">Wok-tossed rice with fresh vegetables and sauces.</div>
+        <div class="menu-meta">
+            <span class="price">₹150</span>
+            <span class="rating">★ 4.2</span>
+        </div>
+        <button>Add to Cart</button>
+    </div>
+</div>
+
+<!-- ITEM 4 -->
+<div class="menu-card">
+    <img src="https://images.unsplash.com/photo-1626074353765-517a681e40be">
+    <div class="menu-content">
+        <div class="menu-title">Butter Naan</div>
+        <div class="menu-desc">Soft tandoor-baked naan brushed with butter.</div>
+        <div class="menu-meta">
+            <span class="price">₹40</span>
+            <span class="rating">★ 4.5</span>
+        </div>
+        <button>Add to Cart</button>
+    </div>
+</div>
+
+<!-- ITEM 5 -->
+<div class="menu-card">
+    <img src="https://images.unsplash.com/photo-1598866594230-a7c12756260f">
+    <div class="menu-content">
+        <div class="menu-title">Chicken Kebab</div>
+        <div class="menu-desc">Juicy grilled chicken kebabs with spices.</div>
+        <div class="menu-meta">
+            <span class="price">₹180</span>
+            <span class="rating">★ 4.7</span>
+        </div>
+        <button>Add to Cart</button>
+    </div>
+</div>
+
+<!-- ITEM 6 -->
+<div class="menu-card">
+    <img src="https://images.unsplash.com/photo-1631515243349-e0cb75fb8d4d">
+    <div class="menu-content">
+        <div class="menu-title">Masala Dosa</div>
+        <div class="menu-desc">Crispy dosa filled with spiced potato masala.</div>
+        <div class="menu-meta">
+            <span class="price">₹90</span>
+            <span class="rating">★ 4.3</span>
+        </div>
+        <button>Add to Cart</button>
+    </div>
+</div>
+
+<!-- ITEM 7 -->
+<div class="menu-card">
+    <img src="https://images.unsplash.com/photo-1625398407796-82650a8c135f">
+    <div class="menu-content">
+        <div class="menu-title">Veg Burger</div>
+        <div class="menu-desc">Crispy veg patty with lettuce and cheese.</div>
+        <div class="menu-meta">
+            <span class="price">₹120</span>
+            <span class="rating">★ 4.1</span>
+        </div>
+        <button>Add to Cart</button>
+    </div>
+</div>
+
+<!-- ITEM 8 -->
+<div class="menu-card">
+    <img src="https://images.unsplash.com/photo-1601924582975-7aa87c9a1b39">
+    <div class="menu-content">
+        <div class="menu-title">Chicken Pizza</div>
+        <div class="menu-desc">Cheesy pizza topped with spicy chicken chunks.</div>
+        <div class="menu-meta">
+            <span class="price">₹280</span>
+            <span class="rating">★ 4.5</span>
+        </div>
+        <button>Add to Cart</button>
+    </div>
+</div>
+
+<!-- ITEM 9 -->
+<div class="menu-card">
+    <img src="https://images.unsplash.com/photo-1617196034738-26c7b6fcd71a">
+    <div class="menu-content">
+        <div class="menu-title">Gulab Jamun</div>
+        <div class="menu-desc">Soft milk-solid dumplings soaked in sugar syrup.</div>
+        <div class="menu-meta">
+            <span class="price">₹80</span>
+            <span class="rating">★ 4.8</span>
+        </div>
+        <button>Add to Cart</button>
+    </div>
+</div>
+
+<!-- ITEM 10 -->
+<div class="menu-card">
+    <img src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092">
+    <div class="menu-content">
+        <div class="menu-title">Cold Coffee</div>
+        <div class="menu-desc">Chilled coffee blended with milk and ice cream.</div>
+        <div class="menu-meta">
+            <span class="price">₹110</span>
+            <span class="rating">★ 4.4</span>
+        </div>
+        <button>Add to Cart</button>
+    </div>
+</div>
+
+</div>
+
+</body>
+</html>
